@@ -41,10 +41,6 @@ Details: [hardware](docs/v1-hardware.md) · [bill of materials](docs/v1-bom.md) 
 
 Rebuilt on the same chassis with a new controller, faster motors and a new perfboard.
 
-| Robot | Perfboard |
-|---|---|
-| ![V2 robot](media/placeholders/v2_robot.svg) | ![V2 perfboard](media/placeholders/v2_perfboard.svg) |
-
 - ADC prescaler set to 16, cutting a read from about 112 µs to about 16 µs per channel
 - Parallel-line rejection by following the sensor cluster closest to the previous position
 - Sharp-corner slow-down and pivot recovery when the line is lost
