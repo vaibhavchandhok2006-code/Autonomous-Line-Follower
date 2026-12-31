@@ -43,7 +43,7 @@ Rebuilt on the same chassis with a new controller, faster motors and a new perfb
 
 https://github.com/user-attachments/assets/777bb6b0-b48a-4bef-a663-7740a31162ed
 
-**[Download the original V2 video (MP4, 3.7 MB)](https://github.com/vaibhavchandhok2006-code/Autonomous-Line-Follower/raw/main/media/videos/v2/v2_fast_demo.mp4)**
+**[Download the V2 video (MP4, 3.7 MB)](https://github.com/vaibhavchandhok2006-code/Autonomous-Line-Follower/raw/main/media/videos/v2/v2_fast_demo.mp4)**
 
 - ADC prescaler set to 16, cutting a read from about 112 µs to about 16 µs per channel
 - Parallel-line rejection by following the sensor cluster closest to the previous position
