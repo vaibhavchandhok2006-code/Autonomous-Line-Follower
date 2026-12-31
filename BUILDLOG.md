@@ -253,3 +253,12 @@ Successfully upgraded the dual DC motor driver firmware on ESP32 to support PWM 
 - **Current status:** Final maze-solving architecture is not yet locked. We are continuing to evaluate the trade-offs between a simpler exploration approach and a coordinate/encoder-based graph-mapping approach before implementation.
 
 
+
+
+## Version 2 (competition build)
+
+- Moved from ESP32 and ESP-IDF to an Arduino Nano with Arduino C++, on the same chassis
+- Added a CD74HC4067 multiplexer for the 8-channel IR array and switched to 600 RPM motors
+- Built a new permanent perfboard; fixed a reverse-voltage fault by switching the positive line instead of ground
+- Wrote firmware in five tabs: automatic spin calibration, cluster-based line tracking, filtered-derivative control and line-loss recovery
+- Tested a junction layer (five junction types, then left-branch turning) and rolled it back to keep a stable race baseline
